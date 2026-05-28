@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# PyCaret / App run logs
+logs.log
+*.log
+
+# Saved models
+*.pkl
+
+# Streamlit config/cache
+.streamlit/
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
